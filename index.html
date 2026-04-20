@@ -463,6 +463,57 @@
       margin: 0;
     }
 
+    /* ── WHO FOR ── */
+    #who-for { background: var(--gray-50); }
+
+    #who-for h2 { color: var(--gray-900); }
+
+    .fit-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      margin-top: 8px;
+    }
+
+    .fit-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 20px;
+      padding: 24px 0;
+      border-bottom: 1px solid var(--gray-200);
+    }
+
+    .fit-item:last-child { border-bottom: none; }
+
+    .fit-check {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--amber);
+      color: var(--black);
+      font-weight: 900;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .fit-title {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--gray-900);
+      margin-bottom: 4px;
+    }
+
+    .fit-desc {
+      font-size: 15px;
+      color: var(--gray-600);
+      line-height: 1.65;
+      margin: 0;
+    }
+
     /* ── OBJECTIONS ── */
     #objections { background: var(--white); }
 
@@ -621,6 +672,60 @@
     </div>
   </section>
 
+  <!-- WHO IS COACH FOR -->
+  <section id="who-for">
+    <div class="container">
+      <div class="section-label">Is This You?</div>
+      <h2>Coach is built for one type of contractor.</h2>
+      <p>Not every GC. Not every trade. One specific company at one specific stage — growing fast enough that the old way of doing things is starting to cost you.</p>
+
+      <div class="fit-list">
+        <div class="fit-item">
+          <div class="fit-check">✓</div>
+          <div>
+            <div class="fit-title">$1M–$15M in annual revenue</div>
+            <p class="fit-desc">Big enough to have real lead volume coming in every week. Small enough that a dedicated sales ops team isn't in the budget yet.</p>
+          </div>
+        </div>
+        <div class="fit-item">
+          <div class="fit-check">✓</div>
+          <div>
+            <div class="fit-title">A growing sales team — or an owner who's still selling</div>
+            <p class="fit-desc">One to five reps, or you're still wearing the sales hat yourself. Either way, the pipeline is bigger than one person's memory can handle.</p>
+          </div>
+        </div>
+        <div class="fit-item">
+          <div class="fit-check">✓</div>
+          <div>
+            <div class="fit-title">You've invested in marketing and it's working</div>
+            <p class="fit-desc">Ads, SEO, a real website — leads are coming in. The problem isn't top of funnel. The problem is what happens after the first call.</p>
+          </div>
+        </div>
+        <div class="fit-item">
+          <div class="fit-check">✓</div>
+          <div>
+            <div class="fit-title">You're ready to adopt technology — not waiting to be dragged</div>
+            <p class="fit-desc">You're not looking for someone to convince you that software can help. You already know. You just need the right tool, not another platform your team won't open.</p>
+          </div>
+        </div>
+        <div class="fit-item">
+          <div class="fit-check">✓</div>
+          <div>
+            <div class="fit-title">You know you're losing deals to poor follow-up</div>
+            <p class="fit-desc">It's not a hunch. You've seen the estimates go quiet. You've watched a job go to a competitor who called back faster. You're done pretending it's not a problem.</p>
+          </div>
+        </div>
+        <div class="fit-item">
+          <div class="fit-check">✓</div>
+          <div>
+            <div class="fit-title">Your CRM is either empty or a graveyard</div>
+            <p class="fit-desc">Tedious data entry, cumbersome process, nobody actually logs anything. The tool that was supposed to solve the problem became another problem. Coach fixes that.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- FASCINATIONS -->
   <section id="fascinations">
     <div class="container">
@@ -700,8 +805,8 @@
           <div class="perk-icon">
             <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
           </div>
-          <div class="perk-title">Grandfathered pricing</div>
-          <p class="perk-desc">Your rate is locked for life, even as public pricing goes up.</p>
+          <div class="perk-title">Shape the roadmap</div>
+          <p class="perk-desc">Your feedback goes directly to the team building it. Founding members set the product direction.</p>
         </div>
         <div class="perk-card">
           <div class="perk-icon">
@@ -760,7 +865,7 @@
   <section id="final-cta">
     <div class="container">
       <h2>Stop losing deals your marketing already paid for.</h2>
-      <p class="cta-sub">Founding cohort. Grandfathered pricing. Direct access to the team.</p>
+      <p class="cta-sub">Founding cohort. Direct access to the team. White-glove setup.</p>
 
       <div id="final-form-wrap">
         <form class="hero-form" id="final-form" style="margin-bottom: 16px;" onsubmit="handleSubmit(event, 'final-form-wrap', 'final-success')">
@@ -774,7 +879,7 @@
       </div>
 
       <div class="cta-perks">
-        <div class="cta-perk-item">Grandfathered pricing</div>
+        <div class="cta-perk-item">Shape the roadmap</div>
         <div class="cta-perk-item">Slack access to the team</div>
         <div class="cta-perk-item">White-glove setup</div>
         <div class="cta-perk-item">Founding member status</div>
